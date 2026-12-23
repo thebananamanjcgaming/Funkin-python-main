@@ -1,0 +1,1 @@
+"""Freeplay chart selection state."""
