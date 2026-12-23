@@ -1,99 +1,130 @@
-# Friday Night Funkin' Python source port
+# Friday Night Funkin' Python Source Port
 
-This repository is a source-port project: Python modules follow the Haxe
-project's `source/funkin/...` package layout and preserve source responsibilities
-and data semantics. It is not a standalone remake or a Haxe-to-Python
-syntax-renaming exercise.
+This repository is a source-port project: Python modules follow the Haxe project's `source/funkin/...` package layout and preserve source responsibilities and data semantics. It is not a standalone remake or a Haxe-to-Python syntax-renaming exercise.
 
-## Port status
+---
 
-| Haxe source | Python port | Status |
+## Port Status
+
+### Core & Application
+
+| Haxe Source | Python Port | Status |
 | --- | --- | --- |
-| `source/Main.hx` | `source/Main.py` | Pygame startup, title/main-menu transitions, chart selection, and gameplay startup; HaxeFlixel save, mod, and window setup are not ported |
+| `source/Main.hx` | `source/Main.py` | SDL2 accelerated window/renderer, sticker & fade transitions, Polymod initialization, volume tray, FPS/debug overlay, and boot/per-song asset preloading |
+| `source/funkin/Conductor.hx` | `source/funkin/Conductor.py` | Time-change mapping, measure/beat/step conversions, timing updates, and signals |
+| `source/funkin/save/Save.hx` | `source/funkin/save/Save.py` | Persistent save data for scores, ranks, and unlock progression |
+| `source/funkin/save/Preferences.hx` | `source/funkin/save/Preferences.py` | User preferences storage (fullscreen, FPS cap, auto-pause, global offset, debug display) |
+
+### Menus & UI
+
+| Haxe Source | Python Port | Status |
+| --- | --- | --- |
 | `source/funkin/ui/title/TitleState.hx` | `source/funkin/ui/title/TitleState.py` | Beat-timed title intro, Enter-to-begin prompt, confirm transition, and persistent menu music |
 | `source/funkin/ui/mainmenu/MainMenuState.hx` | `source/funkin/ui/mainmenu/MainMenuState.py` | Source atlas items, vertical spacing, camera parallax, Story Mode/Freeplay/Options/Credits actions |
-| `source/funkin/ui/story/StoryMenuState.hx` | `source/funkin/ui/story/StoryMenuState.py` | Level-data-backed week selection, source art, shared difficulties, and first-song launch |
-| `source/funkin/ui/freeplay/FreeplayState.hx` | `source/funkin/ui/freeplay/FreeplayState.py` | Asset-backed capsule browser with song and difficulty selection |
-| `source/funkin/ui/options/OptionsState.hx` | `source/funkin/ui/options/OptionsState.py` | Preferences and controls pages with working fullscreen and frame-limit settings |
-| `source/funkin/ui/credits/CreditsState.hx` | `source/funkin/ui/credits/CreditsState.py` | Scrollable credits rendered from the shipped credits data |
-| `source/funkin/Conductor.hx` | `source/funkin/Conductor.py` | Time-change mapping, measure/beat/step conversions, timing updates, signals |
-| `source/funkin/data/song/SongRegistry.hx` | `source/funkin/data/song/SongRegistry.py` | Loads FNF metadata/chart JSON and dispatches legacy formats |
-| `source/funkin/data/song/SongData.hx` | `source/funkin/data/song/SongData.py` | Metadata, offsets, chart/events/notes, time changes and character models |
-| `source/funkin/data/song/migrator/SongDataMigrator.hx` | `source/funkin/data/song/migrator/SongDataMigrator.py` | Migrates 2.0.x and 2.1.x metadata into the current 2.2.x structure |
-| `source/funkin/data/song/importer/FNFLegacyImporter.hx` | `source/funkin/data/song/importer/FNFLegacyImporter.py` | Migrates Week 7 charts, including note lanes, BPM changes, and camera focus events |
-| `source/funkin/data/song/importer/OsuManiaImporter.hx` | `source/funkin/data/song/importer/OsuManiaImporter.py` | Parses and migrates `.osu` Mania beatmaps and hold notes |
-| `source/funkin/data/song/importer/StepManiaImporter.hx` | `source/funkin/data/song/importer/StepManiaImporter.py` | Parses `.sm`/`.ssc` charts, BPM changes, holds, mines, and fake notes |
-| `source/funkin/data/song/SongDataUtils.hx` | `source/funkin/data/song/SongDataUtils.py` | Note/event transforms, sorting, filters, and clipboard serialization |
-| `source/funkin/data/song/SongNoteDataUtils.hx` | `source/funkin/data/song/SongNoteDataUtils.py` | Stacked-note detection and note overwrite behavior |
-| `source/funkin/play/notes/NoteDirection.hx` | `source/funkin/play/notes/NoteDirection.py` | Directions, names, note colors |
-| `source/funkin/play/PlayState.hx` | `source/funkin/play/PlayState.py` | Pygame gameplay slice with song-selected stage/characters, source-derived strumline and health HUD layout, upscroll notes, directional singing, and animated receptors; upstream PlayState is not ported |
-| `source/funkin/play/stage/Stage.hx` | `source/funkin/util/AssetRenderer.py` | Loads stage props and color backdrops, composes chart-selected character Animate-atlas frames, and renders note/receptor Sparrow atlases |
-| `source/funkin/play/scoring/Scoring.hx` | `source/funkin/play/scoring/Scoring.py` | Legacy, Week 7, and PBOT1 scoring/judgments and ranks |
+| `source/funkin/ui/story/StoryMenuState.hx` | `source/funkin/ui/story/StoryMenuState.py` | Level-data-backed week selection, multi-song campaign playlist & score carryover, and shared difficulties |
+| `source/funkin/ui/freeplay/FreeplayState.hx` | `source/funkin/ui/freeplay/FreeplayState.py` | Asset-backed capsule browser with song/difficulty selection, audio previews, rank badges, and character select transition |
+| `source/funkin/ui/charselect/CharSelectState.hx` | `source/funkin/ui/charselect/CharSelectState.py` | Playable character selection screen integrated with Freeplay |
+| `source/funkin/ui/results/ResultState.hx` | `source/funkin/ui/results/ResultState.py` & `RankSlam.py` | End-of-song results screen with score breakdown and rank slam animations |
+| `source/funkin/ui/options/OptionsState.hx` | `source/funkin/ui/options/OptionsState.py` & `FunkinSoundTray.py` | Preferences/controls menus and global sound volume tray |
+| `source/funkin/ui/credits/CreditsState.hx` | `source/funkin/ui/credits/CreditsState.py` | Scrollable credits rendered from shipped credits data (`CreditsDataHandler.py`) |
+| `source/funkin/ui/transition/StickerSubState.hx` | `source/funkin/ui/transition/StickerSubState.py` | Song-specific sticker cover/reveal transitions between gameplay and menus |
 
-The data, timing, scoring, import, menu, and gameplay modules above are not a
-complete conversion of the upstream project. The upstream checkout contains
-hundreds of Haxe modules and depends on HaxeFlixel, Lime, OpenFL, and native
-extensions. The Python menu now follows the upstream main-menu atlases and
-layout. Story Mode selects a level and starts its first song; full campaign
-sequencing, saves, mods, and platform systems remain unported. Options exposes
-the working settings currently supported by this port. Gameplay draws the main
-stage selected by the chart, the chart-selected character animations, both
-note fields, and the health bar, icons, score, and judgment display from a
-local `assets` checkout.
-Mobile layout uses the source strumline scaling math and keeps the requested
-upscroll behavior. Stage props and characters render when their local source
-assets are present; animated stage props and several upstream gameplay systems
-remain unported.
+### Gameplay, Cutscenes & Rendering
 
-The official game assets are proprietary. Keep any local `assets` checkout
-private and do not redistribute it with this Python project.
+| Haxe Source | Python Port | Status |
+| --- | --- | --- |
+| `source/funkin/play/PlayState.hx` | `source/funkin/play/PlayState.py` | Gameplay loop with stages, characters, strumlines, upscroll notes, sustain trails, note splashes, hold covers, health HUD, and pause menu |
+| `source/funkin/play/scoring/Scoring.hx` | `source/funkin/play/scoring/Scoring.py` | Legacy, Week 7, and PBOT1 scoring, hit windows, judgments, and ranks |
+| `source/funkin/play/notes/NoteDirection.hx` | `source/funkin/play/notes/NoteDirection.py` | Directions, names, and note colors |
+| `source/funkin/play/stage/Stage.hx` | `source/funkin/util/AssetRenderer.py` | Loads stage props, color backdrops, Sparrow/Packer atlases, and Adobe Animate atlases |
+| `source/funkin/play/Blazin.hx` | `source/funkin/play/Blazin.py` & `Subtitles.py` | Weekend 1 Blazin' stage combat mechanics and timed subtitle rendering |
+| `source/funkin/play/cutscene/...` | `source/funkin/play/cutscene/...` | Video (`VideoCutscene.py`), Animate Atlas (`AtlasCutscene.py`, `AnimCutscene.py`), Dialogue (`Conversation.py`), `Doppleganger.py`, `ThornsIntro.py`, `ScriptIntro.py`, and `SoundCutscene.py` |
 
-## Development
+### Song Data, Importers & Modding
 
-Python 3.10 or newer and Pygame are required. Install dependencies from this
-folder and start with `main.py`. With the local assets installed, running it
-without arguments starts at the source-style title screen; press Enter through
-the intro to reach the main menu. You can also double-click `main.py` in
-Windows Explorer:
+| Haxe Source | Python Port | Status |
+| --- | --- | --- |
+| `source/funkin/data/song/...` | `SongRegistry.py`, `SongData.py`, `SongDataMigrator.py`, `SongDataUtils.py`, `SongNoteDataUtils.py` | Loads V-Slice metadata/charts, migrates 2.0.x/2.1.x formats to 2.2.x, and handles note/event utilities |
+| `source/funkin/data/song/importer/...` | `FNFLegacyImporter.py`, `OsuManiaImporter.py`, `StepManiaImporter.py` | Imports legacy FNF JSON, Osu!Mania `.osu`, and StepMania `.sm`/`.ssc` charts |
+| `source/funkin/modding/...` | `PolymodHandler.py`, `HScript.py`, `VSlice.py`, `StageScript.py`, `SpriteScript.py`, `ModuleHandler.py`, `AssetScanner.py` | Polymod mod loading, HScript interpreter/runtime bindings, scripted modules, and song/stage scripts |
+
+### Asset Licensing
+The official game assets (`FunkinCrew/funkin.assets`) are proprietary and are **not** distributed with this repository. Keep any local `assets/` directory private.
+
+---
+
+## Setup & Installation
+
+### Requirements
+* **Python 3.10 or newer** (tick **Add python.exe to PATH** in the Windows installer)
+* **Packages:** `pygame-ce`, `numpy`, `opencv-python`, `imageio-ffmpeg`
+
+### Quick Setup (Windows)
+Run **`setup.bat`** (double-click in File Explorer or run from PowerShell/CMD) to install dependencies, switch to `pygame-ce`, verify module imports, and fetch the official assets into `assets/`:
 
 ```powershell
-# Run from Funkin-main-python
-python -m pip install -e .
-python main.py
+# Install into your global Python environment
+.\setup.bat
 
-# Launch a specific chart directly
-python main.py --chart path\to\chart
-
-# Or run directly from its parent folder
-python -m pip install -e .\Funkin-main-python
-python .\Funkin-main-python\main.py
-python .\Funkin-main-python\main.py --chart path\to\chart
+# Or create and install into an isolated .venv folder
+.\setup.bat venv
 ```
 
-The main menu follows the source order: **Story Mode**, **Freeplay**,
-**Options**, and **Credits**. Story Mode uses the bundled level definitions;
-select a week with **Up/Down**, difficulty with **Left/Right**, and start its
-first song with **Enter**. Freeplay lists charts bundled in the local
-`assets/preload/data/songs` folder; use **Up/Down** to select a song,
-**Left/Right** to change difficulty, and **Enter** to play. Press **F2** from
-the main menu to open a local FNF JSON, Osu!Mania `.osu`, or StepMania
-`.sm`/`.ssc` chart; FNF metadata can be specified with `--metadata` when
-launching a chart directly.
-During gameplay use **arrow keys** or **A/S/W/D**, or tap/click a receptor;
-multitouch is supported. **Esc** pauses/resumes; use **Up/Down** and **Enter**
-in the pause menu for Resume, Restart Song, Change Difficulty, Practice Mode,
-or Exit to Menu. After a result, **Enter/Esc** returns to the menu and **R**
-retries. Songs launched from Story or Freeplay return to that selection
-screen; directly opened charts return to Main. Notes scroll upward from below
-the receptors.
+> **Tip:** During the `download_assets.py` step, press **`K`** at any time to skip downloading if you already have your own `assets/` folder.
 
-Run `python main.py --check` to import-check ported modules and run tests, or
-add `--skip-tests` for import checks only.
+### Manual Setup (macOS / Linux / Windows)
+```bash
+python -m pip install -r requirements.txt
+python -m pip uninstall -y pygame
+python -m pip install pygame-ce
+python -m pip install -e .
+python download_assets.py
+```
 
-The title screen and main menu play the bundled menu track; gameplay selects
-the instrumental and available character vocal stems from the chart's song ID.
-Transitions fade between menu states. Character and stage selection follows
-the loaded chart metadata, while the port remains an incremental gameplay
-slice rather than a complete Haxe runtime.
+---
+
+## Running the Game
+
+Once `assets/` is populated, run `main.py` (or double-click `main.py` in File Explorer):
+
+```powershell
+# Start at the title screen
+python main.py
+
+# Launch a specific chart directly (.json, .osu, .sm, .ssc)
+python main.py --chart path\(\to\chart.\)json
+
+# Launch a chart with custom metadata and difficulty
+python main.py --chart path\(\to\chart.json --metadata path\to\metadata.\)json --difficulty hard
+
+# Run module import checks and unit tests
+python main.py --check
+
+# Run module import checks only
+python main.py --check --skip-tests
+```
+
+### Environment Flags
+* **`FNF_PRELOAD_ALL=1`** — Preloads every base-game and mod stage/character at boot instead of loading them per song.
+* **`FNF_PROFILE=1`** — Prints the top 35 slowest functions via `cProfile` when the game exits.
+
+---
+
+## Controls
+
+### Menus
+* **Title Screen:** Press **Enter** to skip the intro and advance to the main menu.
+* **Main Menu:** **Up / Down** to navigate (**Story Mode**, **Freeplay**, **Options**, **Credits**), **Enter** to select, or **F2** to open a local `.json`, `.osu`, `.sm`, or `.ssc` chart file picker.
+* **Story Mode & Freeplay:** **Up / Down** to select a week or song, **Left / Right** to change difficulty, and **Enter** to start. (Freeplay also supports switching playable characters via Character Select.)
+
+### Gameplay & Results
+* **Hit Notes:** **Arrow Keys** or **A / S / W / D** (clicking/tapping receptors and multitouch are also supported).
+* **Volume Control:** **+ / -** or **0** (mute) anywhere via the volume tray.
+* **Pause Menu:** Press **Esc** to pause/resume; use **Up / Down** and **Enter** for **Resume**, **Restart Song**, **Change Difficulty**, **Practice Mode**, or **Exit to Menu**.
+* **Results Screen:** Press **Enter** or **Esc** to return to the previous menu, or **R** to retry.
+
+---
+
+## License
 
 The upstream Apache 2.0 license is retained in `LICENSE.md`.
