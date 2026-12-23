@@ -34,11 +34,19 @@ echo  Friday Night Funkin' Vibe-Slice Engine - dependency setup
 echo ===========================================================
 echo.
 
-REM --- Locate Python ---------------------------------------------------------
+REM --- Locate Python (and catch the Windows Store dummy stub) ---------------
 where python >nul 2>nul
 if errorlevel 1 (
     echo [ERROR] "python" was not found on PATH.
-    echo         Install Python 3.10 or newer from https://www.python.org/downloads/
+    echo         Install Python 3.10 or newer from https://python.org
+    echo         and tick "Add python.exe to PATH" in the installer.
+    goto :fail
+)
+
+python -c "import sys" >nul 2>nul
+if errorlevel 1 (
+    echo [ERROR] Found Windows Store Python stub instead of a real Python install.
+    echo         Install Python 3.10 or newer from https://python.org
     echo         and tick "Add python.exe to PATH" in the installer.
     goto :fail
 )
@@ -88,6 +96,17 @@ if errorlevel 1 (
 )
 echo [OK] Dependencies installed
 
+REM --- Swap standard pygame for pygame-ce cleanly ----------------------------
+echo.
+echo [..] Switching pygame to pygame-ce
+"%PY%" -m pip uninstall -y pygame >nul 2>nul
+"%PY%" -m pip install --force-reinstall pygame-ce
+if errorlevel 1 (
+    echo [ERROR] Failed to install pygame-ce.
+    goto :fail
+)
+echo [OK] pygame-ce installed
+
 REM --- Install the project itself (makes "import funkin" work anywhere) ------
 if "%SKIP_PROJECT%"=="0" (
     echo.
@@ -103,7 +122,7 @@ if "%SKIP_PROJECT%"=="0" (
 REM --- Verify every dependency actually imports ----------------------------
 echo.
 echo [..] Verifying installed dependencies
-"%PY%" -c "import pygame, numpy, cv2, imageio_ffmpeg; print('pygame        ', pygame.version.ver); print('numpy         ', numpy.__version__); print('opencv-python ', cv2.__version__); print('imageio-ffmpeg', imageio_ffmpeg.__version__)"
+"%PY%" -c "import pygame, numpy, cv2, imageio_ffmpeg; print('pygame-ce     ', pygame.version.ver); print('numpy         ', numpy.__version__); print('opencv-python ', cv2.__version__); print('imageio-ffmpeg', imageio_ffmpeg.__version__)"
 if errorlevel 1 (
     echo [ERROR] One or more dependencies failed to import.
     goto :fail
@@ -112,7 +131,15 @@ if errorlevel 1 (
 echo.
 echo [..] Import-checking the ported modules
 "%PY%" main.py --check --skip-tests
-if errorlevel 1 echo [WARN] Import check reported problems; run "python main.py --check" for details.
+if errorlevel 1 echo [WARN] Import check reported problems; run "%PY%" main.py --check for details.
+
+echo.
+echo [..] Downloading the game assets...
+"%PY%" download_assets.py
+if errorlevel 1 (
+    echo [ERROR] Asset download failed.
+    goto :fail
+)
 
 echo.
 echo ==========================================================
@@ -120,9 +147,11 @@ echo  Setup complete.
 echo  Start the game with:  "%PY%" main.py
 echo ==========================================================
 if "%USE_VENV%"=="1" echo  The .venv\Scripts folder is now active in this window.
+pause
 endlocal & exit /b 0
 
 :fail
 echo.
 echo Setup failed. Fix the problem above and run setup.bat again.
+pause
 endlocal & exit /b 1
