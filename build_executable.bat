@@ -1,0 +1,1 @@
+python -m PyInstaller --onedir --windowed --name "Funkin" --paths source --collect-submodules funkin --hidden-import Main --add-data "source;source" --add-data "assets;assets" main.py

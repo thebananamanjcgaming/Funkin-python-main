@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funkin-python-port"
+version = "0.1.0"
+description = "A structure-preserving Python source port of Friday Night Funkin'"
+requires-python = ">=3.10"
+license = { file = "LICENSE.md" }
+dependencies = ["pygame>=2.6.1,<3"]
+
+[tool.setuptools]
+package-dir = {"" = "source"}
+py-modules = ["Main"]
+
+[tool.setuptools.packages.find]
+where = ["source"]
+include = ["funkin*"]

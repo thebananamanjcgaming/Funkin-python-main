@@ -1,0 +1,770 @@
+[cutscene] 12:31:24 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 12:31:24 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 12:31:24 intro allowed: opening animation 'erectIntro1'
+[cutscene] 12:31:24 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 12:31:24   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:31:24 selected: AnimCutscene
+[cutscene] 12:31:24 SKIP key 'space' pressed 583 ms into the intro
+[cutscene] 12:31:24 AnimCutscene ended after 583 of 9800 ms, 0/20 events fired, skipped=True
+[cutscene] 12:31:24 first update at +584 ms
+[cutscene] 12:31:24 countdown begins
+[cutscene] 12:43:00 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 12:43:00 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 12:43:00 intro allowed: opening animation 'erectIntro1'
+[cutscene] 12:43:00 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 12:43:00   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:43:00 selected: AnimCutscene
+[cutscene] 12:43:00 first update at +607 ms
+[cutscene] 12:43:00 event at frame 0 (+607 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:43:00 event at frame 0 (+607 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:43:00 event at frame 0 (+607 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:43:00 event at frame 0 (+607 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:43:01 first draw at +607 ms
+[cutscene] 12:43:01 event at frame 22 (+1144 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 12:43:01   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:43:01 event at frame 22 (+1144 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 12:43:02 event at frame 62 (+2593 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:43:02 event at frame 62 (+2593 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:43:03 event at frame 84 (+3538 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:03 event at frame 84 (+3538 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:04 event at frame 104 (+4339 ms): {'playerAnim': 'superHey'}
+[cutscene] 12:43:04 event at frame 104 (+4339 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 12:43:06 event at frame 137 (+5719 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:43:06 event at frame 137 (+5719 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:43:06 event at frame 144 (+6005 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 12:43:06   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 12:43:06 event at frame 150 (+6280 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:06 event at frame 150 (+6280 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:07 event at frame 170 (+7096 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 12:43:08 event at frame 202 (+8442 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:08 event at frame 202 (+8442 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:43:10 AnimCutscene ended after 10214 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 12:43:10 countdown begins
+[cutscene] 12:50:52 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 12:50:52 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 12:50:52 intro allowed: opening animation 'erectIntro1'
+[cutscene] 12:50:52 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 12:50:52   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:50:52 selected: AnimCutscene
+[cutscene] 12:50:52 first update at +562 ms
+[cutscene] 12:50:52 event at frame 0 (+562 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:50:52 event at frame 0 (+562 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:50:52 event at frame 0 (+562 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:50:52 event at frame 0 (+562 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:50:53 first draw at +562 ms
+[cutscene] 12:50:53 event at frame 22 (+1039 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 12:50:53   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:50:53 event at frame 22 (+1039 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 12:50:54 event at frame 62 (+2602 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:50:54 event at frame 62 (+2602 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:50:55 event at frame 84 (+3521 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:50:55 event at frame 84 (+3521 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:50:56 event at frame 104 (+4340 ms): {'playerAnim': 'superHey'}
+[cutscene] 12:50:56 event at frame 104 (+4340 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 12:50:57 event at frame 137 (+5722 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:50:57 event at frame 137 (+5722 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:50:58 event at frame 144 (+6063 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 12:50:58   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 12:50:58 event at frame 150 (+6277 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:50:58 event at frame 150 (+6277 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:50:59 event at frame 170 (+7089 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 12:51:00 event at frame 202 (+8423 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:51:00 event at frame 202 (+8423 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:51:02 AnimCutscene ended after 10205 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 12:51:02 countdown begins
+[cutscene] 12:57:10 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 12:57:10 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 12:57:10 intro allowed: opening animation 'erectIntro1'
+[cutscene] 12:57:10 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 12:57:10   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:57:10 selected: AnimCutscene
+[cutscene] 12:57:10 first update at +568 ms
+[cutscene] 12:57:10 event at frame 0 (+568 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:57:10 event at frame 0 (+568 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 12:57:10 event at frame 0 (+568 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:57:10 event at frame 0 (+568 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:57:11 first draw at +568 ms
+[cutscene] 12:57:11 event at frame 22 (+1048 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 12:57:11   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 12:57:11 event at frame 22 (+1048 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 12:57:12 event at frame 62 (+2584 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:57:12 event at frame 62 (+2584 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 12:57:13 event at frame 84 (+3506 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:13 event at frame 84 (+3506 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:14 event at frame 104 (+4353 ms): {'playerAnim': 'superHey'}
+[cutscene] 12:57:14 event at frame 104 (+4353 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 12:57:15 event at frame 137 (+5728 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:57:15 event at frame 137 (+5728 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 12:57:16 event at frame 144 (+6073 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 12:57:16   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 12:57:16 event at frame 150 (+6302 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:16 event at frame 150 (+6302 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:17 event at frame 170 (+7084 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 12:57:18 event at frame 202 (+8419 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:18 event at frame 202 (+8419 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 12:57:20 AnimCutscene ended after 10206 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 12:57:20 countdown begins
+[cutscene] 13:00:36 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:00:36 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:00:36 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:00:36 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:00:36   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:00:36 selected: AnimCutscene
+[cutscene] 13:00:36 first update at +566 ms
+[cutscene] 13:00:36 event at frame 0 (+566 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:00:36 event at frame 0 (+566 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:00:36 event at frame 0 (+566 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:00:36 event at frame 0 (+566 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:00:36 first draw at +566 ms
+[cutscene] 13:00:36 SKIP key 'space' pressed 1047 ms into the intro
+[cutscene] 13:00:36 AnimCutscene ended after 1047 of 9800 ms, 4/20 events fired, skipped=True
+[cutscene] 13:00:36 countdown begins
+[cutscene] 13:02:23 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:02:23 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:02:23 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:02:23 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:02:23   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:02:23 selected: AnimCutscene
+[cutscene] 13:02:23 first update at +566 ms
+[cutscene] 13:02:23 event at frame 0 (+566 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:02:23 event at frame 0 (+566 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:02:23 event at frame 0 (+566 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:02:23 event at frame 0 (+566 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:02:23 first draw at +566 ms
+[cutscene] 13:02:23 event at frame 22 (+1050 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:02:23   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:02:23 event at frame 22 (+1050 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:02:25 event at frame 62 (+2592 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:02:25 event at frame 62 (+2592 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:02:26 event at frame 84 (+3522 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:02:26 event at frame 84 (+3522 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:02:27 event at frame 104 (+4359 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:02:27 event at frame 104 (+4359 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:02:28 event at frame 137 (+5713 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:02:28 event at frame 137 (+5713 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:02:28 event at frame 144 (+6094 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:02:28   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:02:28 event at frame 150 (+6288 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:02:28 event at frame 150 (+6288 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:02:29 event at frame 170 (+7089 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:02:29 SKIP key 'escape' pressed 7281 ms into the intro
+[cutscene] 13:02:29 AnimCutscene ended after 7281 of 9800 ms, 18/20 events fired, skipped=True
+[cutscene] 13:02:29 countdown begins
+[cutscene] 13:08:55 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:08:55 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:08:55 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:08:55 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:08:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:08:55 selected: AnimCutscene
+[cutscene] 13:08:55 SKIP key 'space' pressed 564 ms into the intro
+[cutscene] 13:08:55 AnimCutscene ended after 564 of 9800 ms, 0/20 events fired, skipped=True
+[cutscene] 13:08:55 first update at +564 ms
+[cutscene] 13:08:55 countdown begins
+[cutscene] 13:17:48 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:17:48 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:17:48 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:17:48 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:17:48   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:17:48 selected: AnimCutscene
+[cutscene] 13:17:48 first update at +564 ms
+[cutscene] 13:17:48 event at frame 0 (+564 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:17:48 event at frame 0 (+564 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:17:48 event at frame 0 (+564 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:17:48 event at frame 0 (+564 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:17:49 first draw at +564 ms
+[cutscene] 13:17:49 event at frame 22 (+1044 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:17:49   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:17:49 event at frame 22 (+1044 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:17:50 event at frame 62 (+2589 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:17:50 event at frame 62 (+2589 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:17:51 event at frame 84 (+3500 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:17:51 event at frame 84 (+3500 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:17:52 event at frame 104 (+4369 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:17:52 event at frame 104 (+4369 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:17:54 event at frame 137 (+5711 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:17:54 event at frame 137 (+5711 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:17:54 event at frame 144 (+6056 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:17:54   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:17:54 event at frame 150 (+6274 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:17:54 event at frame 150 (+6274 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:17:55 event at frame 170 (+7101 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:17:56 SKIP key 'escape' pressed 7762 ms into the intro
+[cutscene] 13:17:56 AnimCutscene ended after 7762 of 9800 ms, 18/20 events fired, skipped=True
+[cutscene] 13:17:56 countdown begins
+[cutscene] 13:19:36 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:19:36 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:19:36 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:19:36 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:19:36   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:19:36 selected: AnimCutscene
+[cutscene] 13:19:36 first update at +571 ms
+[cutscene] 13:19:36 event at frame 0 (+571 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:19:36 event at frame 0 (+571 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:19:36 event at frame 0 (+571 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:36 event at frame 0 (+571 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:37 first draw at +571 ms
+[cutscene] 13:19:37 SKIP key 'space' pressed 1057 ms into the intro
+[cutscene] 13:19:37 AnimCutscene ended after 1057 of 9800 ms, 4/20 events fired, skipped=True
+[cutscene] 13:19:37 countdown begins
+[cutscene] 13:19:55 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:19:55 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:19:55 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:19:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:19:55 selected: AnimCutscene
+[cutscene] 13:19:55 first update at +515 ms
+[cutscene] 13:19:55 event at frame 0 (+515 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:19:55 event at frame 0 (+515 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:19:55 event at frame 0 (+515 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:55 event at frame 0 (+515 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:55 first draw at +515 ms
+[cutscene] 13:19:55 event at frame 22 (+993 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:19:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:19:55 event at frame 22 (+993 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:19:57 event at frame 62 (+2584 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:57 event at frame 62 (+2584 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:19:58 event at frame 84 (+3508 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:19:58 event at frame 84 (+3508 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:19:59 event at frame 104 (+4364 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:19:59 event at frame 104 (+4364 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:20:00 event at frame 137 (+5713 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:20:00 event at frame 137 (+5713 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:20:00 event at frame 144 (+6049 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:20:00   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:20:01 event at frame 150 (+6295 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:20:01 event at frame 150 (+6295 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:20:01 event at frame 170 (+7094 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:20:03 event at frame 202 (+8442 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:20:03 event at frame 202 (+8442 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:20:05 AnimCutscene ended after 10227 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:20:05 countdown begins
+[cutscene] 13:27:22 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:27:22 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:27:22 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:27:22 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:27:22   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:27:22 selected: AnimCutscene
+[cutscene] 13:27:22 first update at +570 ms
+[cutscene] 13:27:22 event at frame 0 (+570 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:27:22 event at frame 0 (+570 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:27:22 event at frame 0 (+570 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:23 event at frame 0 (+570 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:23 first draw at +570 ms
+[cutscene] 13:27:23 SKIP key 'space' pressed 1056 ms into the intro
+[cutscene] 13:27:23 AnimCutscene ended after 1056 of 9800 ms, 4/20 events fired, skipped=True
+[cutscene] 13:27:23 countdown begins
+[cutscene] 13:27:32 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:27:32 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:27:32 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:27:32   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:27:32 selected: AnimCutscene
+[cutscene] 13:27:32 first update at +506 ms
+[cutscene] 13:27:32 event at frame 0 (+506 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:27:32 event at frame 0 (+506 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:27:32 event at frame 0 (+506 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:32 event at frame 0 (+506 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:33 first draw at +506 ms
+[cutscene] 13:27:33 event at frame 22 (+974 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:27:33   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:27:33 event at frame 22 (+974 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:27:34 event at frame 62 (+2591 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:34 event at frame 62 (+2591 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:27:35 event at frame 84 (+3524 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:35 event at frame 84 (+3524 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:36 event at frame 104 (+4358 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:27:36 event at frame 104 (+4358 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:27:37 event at frame 137 (+5738 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:27:37 event at frame 137 (+5738 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:27:38 event at frame 144 (+6015 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:27:38   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:27:38 event at frame 150 (+6325 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:38 event at frame 150 (+6325 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:39 event at frame 170 (+7152 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:27:40 event at frame 202 (+8463 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:40 event at frame 202 (+8463 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:27:42 AnimCutscene ended after 10280 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:27:42 countdown begins
+[cutscene] 13:30:34 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:30:34 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:30:34 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:30:34 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:30:34   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:30:34 selected: AnimCutscene
+[cutscene] 13:30:34 first update at +568 ms
+[cutscene] 13:30:34 event at frame 0 (+568 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:30:34 event at frame 0 (+568 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:30:34 event at frame 0 (+568 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:30:34 event at frame 0 (+568 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:30:35 first draw at +568 ms
+[cutscene] 13:30:35 event at frame 22 (+1049 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:30:35   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:30:35 event at frame 22 (+1049 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:30:36 event at frame 62 (+2584 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:30:36 event at frame 62 (+2584 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:30:37 event at frame 84 (+3506 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:37 event at frame 84 (+3506 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:38 event at frame 104 (+4343 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:30:38 event at frame 104 (+4343 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:30:39 event at frame 137 (+5719 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:30:39 event at frame 137 (+5719 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:30:40 event at frame 144 (+6012 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:30:40   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:30:40 event at frame 150 (+6252 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:40 event at frame 150 (+6252 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:41 event at frame 170 (+7095 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:30:42 event at frame 202 (+8419 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:42 event at frame 202 (+8419 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:30:44 AnimCutscene ended after 10216 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:30:44 countdown begins
+[cutscene] 13:34:52 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:34:52 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:34:52 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:34:52 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:34:52   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:34:55 selected: AnimCutscene
+[cutscene] 13:34:55 first update at +2821 ms
+[cutscene] 13:34:55 event at frame 0 (+2821 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:34:55 event at frame 0 (+2821 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:34:55 event at frame 0 (+2821 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:34:55 event at frame 0 (+2821 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:34:55 event at frame 22 (+2821 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:34:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:34:55 event at frame 22 (+2821 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:34:55 event at frame 62 (+2821 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:34:55 event at frame 62 (+2821 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:34:55 first draw at +2821 ms
+[cutscene] 13:34:55 SKIP key 'space' pressed 2995 ms into the intro
+[cutscene] 13:34:55 AnimCutscene ended after 2995 of 9800 ms, 8/20 events fired, skipped=True
+[cutscene] 13:34:55 countdown begins
+[cutscene] 13:35:06 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:35:06 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:35:06 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:35:07   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:35:09 selected: AnimCutscene
+[cutscene] 13:35:09 first update at +2681 ms
+[cutscene] 13:35:09 event at frame 0 (+2681 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:35:09 event at frame 0 (+2681 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:35:09 event at frame 0 (+2681 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:35:09 event at frame 0 (+2681 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:35:09 event at frame 22 (+2681 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:35:09   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:35:09 event at frame 22 (+2681 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:35:09 event at frame 62 (+2681 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:35:09 event at frame 62 (+2681 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:35:09 first draw at +2681 ms
+[cutscene] 13:35:10 event at frame 84 (+3509 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:10 event at frame 84 (+3509 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:10 event at frame 104 (+4342 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:35:10 event at frame 104 (+4342 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:35:12 event at frame 137 (+5716 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:35:12 event at frame 137 (+5716 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:35:12 event at frame 144 (+6003 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:35:12   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:35:12 event at frame 150 (+6253 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:12 event at frame 150 (+6253 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:13 event at frame 170 (+7088 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:35:14 event at frame 202 (+8417 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:14 event at frame 202 (+8417 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:35:16 AnimCutscene ended after 10205 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:35:16 countdown begins
+[cutscene] 13:37:40 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 13:37:48 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:37:48 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:37:48 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:37:48 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:37:48   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:37:48 selected: AnimCutscene
+[cutscene] 13:37:48 first update at +10498 ms
+[cutscene] 13:37:48 event at frame 0 (+10498 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:37:48 event at frame 0 (+10498 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:37:48 event at frame 0 (+10498 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:37:48 event at frame 0 (+10498 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:37:48 event at frame 22 (+10498 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:37:48   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:37:48 event at frame 22 (+10498 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:37:48 event at frame 62 (+10498 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:37:48 event at frame 62 (+10498 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:37:48 event at frame 84 (+10498 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 event at frame 84 (+10498 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 event at frame 104 (+10498 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:37:48 event at frame 104 (+10498 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:37:48 event at frame 137 (+10498 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:37:48 event at frame 137 (+10498 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:37:48 event at frame 144 (+10498 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:37:48   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:37:48 event at frame 150 (+10498 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 event at frame 150 (+10498 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 event at frame 170 (+10498 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:37:48 event at frame 202 (+10498 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 event at frame 202 (+10498 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:37:48 first draw at +10498 ms
+[cutscene] 13:37:49 AnimCutscene ended after 10908 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:37:49 countdown begins
+[cutscene] 13:38:08 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:38:08 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:38:08 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:38:08   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:38:08 selected: AnimCutscene
+[cutscene] 13:38:08 first update at +10573 ms
+[cutscene] 13:38:08 event at frame 0 (+10573 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:38:08 event at frame 0 (+10573 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:38:08 event at frame 0 (+10573 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:38:08 event at frame 0 (+10573 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:38:08 event at frame 22 (+10573 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:38:08   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:38:08 event at frame 22 (+10573 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:38:08 event at frame 62 (+10573 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:38:08 event at frame 62 (+10573 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:38:08 event at frame 84 (+10573 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 event at frame 84 (+10573 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 event at frame 104 (+10573 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:38:08 event at frame 104 (+10573 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:38:08 event at frame 137 (+10573 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:38:08 event at frame 137 (+10573 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:38:08 event at frame 144 (+10573 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:38:08   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:38:08 event at frame 150 (+10573 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 event at frame 150 (+10573 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 event at frame 170 (+10573 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:38:08 event at frame 202 (+10573 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 event at frame 202 (+10573 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:38:08 first draw at +10573 ms
+[cutscene] 13:38:09 AnimCutscene ended after 10974 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:38:09 countdown begins
+[cutscene] 13:40:46 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 13:40:55 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:40:55 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:40:55 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:40:55 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:40:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:40:55 selected: AnimCutscene
+[cutscene] 13:40:55 first update at +61 ms
+[cutscene] 13:40:55 event at frame 0 (+61 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:40:55 event at frame 0 (+61 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:40:55 event at frame 0 (+61 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:40:55 event at frame 0 (+61 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:40:55 first draw at +61 ms
+[cutscene] 13:40:56 event at frame 22 (+919 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:40:56   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:40:56 event at frame 22 (+919 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:40:57 event at frame 62 (+2587 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:40:57 event at frame 62 (+2587 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:40:58 event at frame 84 (+3512 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:40:58 event at frame 84 (+3512 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:40:59 event at frame 104 (+4341 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:40:59 event at frame 104 (+4341 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:41:00 event at frame 137 (+5721 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:41:00 event at frame 137 (+5721 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:41:01 event at frame 144 (+6011 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:41:01   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:41:01 event at frame 150 (+6264 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:41:01 event at frame 150 (+6264 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:41:02 event at frame 170 (+7084 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:41:03 event at frame 202 (+8418 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:41:03 event at frame 202 (+8418 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:41:05 AnimCutscene ended after 10212 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:41:05 countdown begins
+[cutscene] 13:46:38 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 13:46:47 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:46:47 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:46:47 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:46:47 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:46:47   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:46:47 selected: AnimCutscene
+[cutscene] 13:46:47 first update at +61 ms
+[cutscene] 13:46:47 event at frame 0 (+61 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:46:47 event at frame 0 (+61 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:46:47 event at frame 0 (+61 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:46:47 event at frame 0 (+61 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:46:47 first draw at +61 ms
+[cutscene] 13:46:48 event at frame 22 (+924 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:46:48   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:46:48 event at frame 22 (+924 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:46:49 event at frame 62 (+2584 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:46:49 event at frame 62 (+2584 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:46:50 event at frame 84 (+3500 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:50 event at frame 84 (+3500 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:51 event at frame 104 (+4338 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:46:51 event at frame 104 (+4338 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:46:52 event at frame 137 (+5710 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:46:52 event at frame 137 (+5710 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:46:53 event at frame 144 (+6003 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:46:53   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:46:53 event at frame 150 (+6259 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:53 event at frame 150 (+6259 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:54 event at frame 170 (+7088 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:46:55 event at frame 202 (+8428 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:55 event at frame 202 (+8428 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:46:57 AnimCutscene ended after 10216 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:46:57 countdown begins
+[cutscene] 13:50:04 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 13:50:13 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 13:50:13 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 13:50:13 intro allowed: opening animation 'erectIntro1'
+[cutscene] 13:50:13 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 13:50:13   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:50:13 selected: AnimCutscene
+[cutscene] 13:50:13 first update at +63 ms
+[cutscene] 13:50:13 event at frame 0 (+63 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:50:13 event at frame 0 (+63 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 13:50:13 event at frame 0 (+63 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:50:13 event at frame 0 (+63 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:50:13 first draw at +63 ms
+[cutscene] 13:50:14 event at frame 22 (+921 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 13:50:14   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 13:50:14 event at frame 22 (+921 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 13:50:15 event at frame 62 (+2589 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:50:15 event at frame 62 (+2589 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 13:50:16 event at frame 84 (+3512 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:16 event at frame 84 (+3512 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:17 event at frame 104 (+4339 ms): {'playerAnim': 'superHey'}
+[cutscene] 13:50:17 event at frame 104 (+4339 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 13:50:18 event at frame 137 (+5710 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:50:18 event at frame 137 (+5710 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 13:50:19 event at frame 144 (+6009 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 13:50:19   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 13:50:19 event at frame 150 (+6260 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:19 event at frame 150 (+6260 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:20 event at frame 170 (+7088 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 13:50:21 event at frame 202 (+8417 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:21 event at frame 202 (+8417 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 13:50:23 AnimCutscene ended after 10226 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 13:50:23 countdown begins
+[cutscene] 14:01:39 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 14:01:55 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 14:01:55 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 14:01:55 intro allowed: opening animation 'erectIntro1'
+[cutscene] 14:01:55 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 14:01:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:01:55 selected: AnimCutscene
+[cutscene] 14:01:55 first update at +64 ms
+[cutscene] 14:01:55 event at frame 0 (+64 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:01:55 event at frame 0 (+64 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:01:55 event at frame 0 (+64 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:01:55 event at frame 0 (+64 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:01:55 first draw at +64 ms
+[cutscene] 14:01:55 event at frame 22 (+920 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 14:01:55   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:01:56 event at frame 22 (+920 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 14:01:57 event at frame 62 (+2592 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:01:57 event at frame 62 (+2592 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:01:58 event at frame 84 (+3544 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:01:58 event at frame 84 (+3544 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:01:59 event at frame 104 (+4377 ms): {'playerAnim': 'superHey'}
+[cutscene] 14:01:59 event at frame 104 (+4377 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 14:02:00 event at frame 137 (+5723 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:02:00 event at frame 137 (+5723 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:02:01 event at frame 144 (+6013 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 14:02:01   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 14:02:01 event at frame 150 (+6253 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:02:01 event at frame 150 (+6253 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:02:02 event at frame 170 (+7111 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 14:02:03 event at frame 202 (+8418 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:02:03 event at frame 202 (+8418 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:02:05 AnimCutscene ended after 10250 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 14:02:05 countdown begins
+[cutscene] 14:05:57 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 14:06:12 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 14:06:13 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 14:06:13 intro allowed: opening animation 'erectIntro1'
+[cutscene] 14:06:13 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 14:06:13   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:06:13 selected: AnimCutscene
+[cutscene] 14:06:13 first update at +68 ms
+[cutscene] 14:06:13 event at frame 0 (+68 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:06:13 event at frame 0 (+68 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:06:13 event at frame 0 (+68 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:06:13 event at frame 0 (+68 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:06:13 first draw at +68 ms
+[cutscene] 14:06:13 event at frame 22 (+919 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 14:06:13   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:06:13 event at frame 22 (+919 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 14:06:15 event at frame 62 (+2589 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:06:15 event at frame 62 (+2589 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:06:16 event at frame 84 (+3513 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:16 event at frame 84 (+3513 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:17 event at frame 104 (+4346 ms): {'playerAnim': 'superHey'}
+[cutscene] 14:06:17 event at frame 104 (+4346 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 14:06:18 event at frame 137 (+5738 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:06:18 event at frame 137 (+5738 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:06:18 event at frame 144 (+6015 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 14:06:18   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 14:06:19 event at frame 150 (+6263 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:19 event at frame 150 (+6263 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:20 event at frame 170 (+7093 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 14:06:21 event at frame 202 (+8421 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:21 event at frame 202 (+8421 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:06:23 AnimCutscene ended after 10238 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 14:06:23 countdown begins
+[cutscene] 14:09:50 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 14:10:06 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 14:10:06 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 14:10:06 intro allowed: opening animation 'erectIntro1'
+[cutscene] 14:10:06 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 14:10:06   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:10:06 selected: AnimCutscene
+[cutscene] 14:10:06 first update at +69 ms
+[cutscene] 14:10:06 event at frame 0 (+69 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:10:06 event at frame 0 (+69 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:10:06 event at frame 0 (+69 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:10:06 event at frame 0 (+69 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:10:06 first draw at +69 ms
+[cutscene] 14:10:07 event at frame 22 (+917 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 14:10:07   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:10:07 event at frame 22 (+917 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 14:10:09 event at frame 62 (+2587 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:10:09 event at frame 62 (+2587 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:10:10 event at frame 84 (+3527 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:10 event at frame 84 (+3527 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:10 event at frame 104 (+4357 ms): {'playerAnim': 'superHey'}
+[cutscene] 14:10:10 event at frame 104 (+4357 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 14:10:12 event at frame 137 (+5744 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:10:12 event at frame 137 (+5744 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:10:12 event at frame 144 (+6039 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 14:10:12   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 14:10:12 event at frame 150 (+6268 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:12 event at frame 150 (+6268 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:13 event at frame 170 (+7108 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 14:10:14 event at frame 202 (+8417 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:14 event at frame 202 (+8417 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:10:16 AnimCutscene ended after 10250 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 14:10:16 countdown begins
+[cutscene] 14:28:08 renderer could NOT DRAW shaded animation 'intro' (args ('bf-qt', 'intro'))
+[cutscene] 14:28:26 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 14:28:27 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 14:28:27 intro allowed: opening animation 'erectIntro1'
+[cutscene] 14:28:27 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 14:28:27   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:28:27 selected: AnimCutscene
+[cutscene] 14:28:27 first update at +70 ms
+[cutscene] 14:28:27 event at frame 0 (+70 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:28:27 event at frame 0 (+70 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 14:28:27 event at frame 0 (+70 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:28:27 event at frame 0 (+70 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:28:27 first draw at +70 ms
+[cutscene] 14:28:27 event at frame 22 (+925 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 14:28:27   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 14:28:27 event at frame 22 (+925 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 14:28:29 event at frame 62 (+2588 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:28:29 event at frame 62 (+2588 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 14:28:30 event at frame 84 (+3535 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:30 event at frame 84 (+3535 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:31 event at frame 104 (+4362 ms): {'playerAnim': 'superHey'}
+[cutscene] 14:28:31 event at frame 104 (+4362 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 14:28:32 event at frame 137 (+5765 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:28:32 event at frame 137 (+5765 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 14:28:33 event at frame 144 (+6008 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 14:28:33   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 14:28:33 event at frame 150 (+6270 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:33 event at frame 150 (+6270 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:34 event at frame 170 (+7106 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 14:28:35 event at frame 202 (+8422 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:35 event at frame 202 (+8422 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 14:28:37 AnimCutscene ended after 10242 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 14:28:37 countdown begins
+[cutscene] 14:53:50 --- start song='roses' variation='erect' opponent='senpai-angry' player='bf-pixel' stage='schoolErect' story=False skip_cutscene=False
+[cutscene] 14:53:50 detect ('erect'): roses: no song script found
+[cutscene] 14:53:50 freeplay: no intro timeline or script intro for 'roses' ('erect')
+[cutscene] 14:53:50 selected: NONE (straight to countdown)
+[cutscene] 14:53:50 countdown begins
+[cutscene] 14:59:10 --- start song='roses' variation='erect' opponent='senpai-angry' player='bf-pixel' stage='schoolErect' story=False skip_cutscene=False
+[cutscene] 14:59:10 detect ('erect'): roses: no song script found
+[cutscene] 14:59:10 freeplay: no intro timeline or script intro for 'roses' ('erect')
+[cutscene] 14:59:10 selected: NONE (straight to countdown)
+[cutscene] 14:59:10 countdown begins
+[cutscene] 15:07:30 --- start song='roses' variation='erect' opponent='senpai-angry' player='bf-pixel' stage='schoolErect' story=False skip_cutscene=False
+[cutscene] 15:07:30 detect ('erect'): roses: no song script found
+[cutscene] 15:07:30 freeplay: no intro timeline or script intro for 'roses' ('erect')
+[cutscene] 15:07:30 selected: NONE (straight to countdown)
+[cutscene] 15:07:30 countdown begins
+[cutscene] 15:08:33 --- start song='blammed' variation='pico' opponent='pico' player='pico-playable' stage='phillyTrainErect' story=False skip_cutscene=False
+[cutscene] 15:08:33 selected: DopplegangerCutscene
+[cutscene] 15:08:46 countdown begins
+[cutscene] 15:09:22 --- start song='stress' variation='pico' opponent='tankman-bloody' player='pico-holding-nene' stage='tankmanBattlefieldErect' story=False skip_cutscene=False
+[cutscene] 15:09:22 detect ('pico'): stress: no song script found
+[cutscene] 15:09:22 make_cutscene: dialogue=None intro timeline=no
+[cutscene] 15:09:22 make_cutscene: using built-in rules for 'stress'
+[cutscene] 15:09:23 selected: VideoCutscene
+[cutscene] 15:09:57 countdown begins
+[cutscene] 15:13:15 --- start song='ugh' variation='erect' opponent='tankman' player='bf' stage='tankmanBattlefieldErect' story=False skip_cutscene=False
+[cutscene] 15:13:15 detect ('erect'): ugh: no song script found
+[cutscene] 15:13:15 freeplay: no intro timeline or script intro for 'ugh' ('erect')
+[cutscene] 15:13:15 selected: NONE (straight to countdown)
+[cutscene] 15:13:15 countdown begins
+[cutscene] 15:13:36 --- start song='stress' variation='pico' opponent='tankman-bloody' player='pico-holding-nene' stage='tankmanBattlefieldErect' story=False skip_cutscene=False
+[cutscene] 15:13:36 detect ('pico'): stress: no song script found
+[cutscene] 15:13:36 make_cutscene: dialogue=None intro timeline=no
+[cutscene] 15:13:36 make_cutscene: using built-in rules for 'stress'
+[cutscene] 15:13:37 selected: VideoCutscene
+[cutscene] 15:13:40 countdown begins
+[cutscene] 15:17:01 --- start song='madness' variation='default' opponent='tricky' player='bftricky' stage='nevadaM' story=False skip_cutscene=False
+[cutscene] 15:17:01 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\Vs Tricky\scripts\songs\madness.hxc does not cancel and restart the countdown
+[cutscene] 15:17:01 freeplay: no intro timeline or script intro for 'madness' ('default')
+[cutscene] 15:17:01 selected: NONE (straight to countdown)
+[cutscene] 15:17:01 countdown begins
+[cutscene] 15:20:01 --- start song='hellclown' variation='default' opponent='trickyH' player='bfhell' stage='nevadaSpook' story=False skip_cutscene=False
+[cutscene] 15:20:01 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\Vs Tricky\scripts\songs\hellclown.hxc does not cancel and restart the countdown
+[cutscene] 15:20:01 freeplay: no intro timeline or script intro for 'hellclown' ('default')
+[cutscene] 15:20:01 selected: NONE (straight to countdown)
+[cutscene] 15:20:01 countdown begins
+[cutscene] 15:22:23 --- start song='blissful' variation='erect' opponent='qt' player='bf-qt' stage='qtStageCityErect' story=False skip_cutscene=False
+[cutscene] 15:22:23 detect: intro read from C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\qt-rewired-pc_b70bc\scripts\songs\blissful-erect.hxc (opening 'erectIntro1', 9.8s, 20 events)
+[cutscene] 15:22:23 intro allowed: opening animation 'erectIntro1'
+[cutscene] 15:22:23 AnimCutscene created: 'erectIntro1', 9800 ms, 20 events
+[cutscene] 15:22:23   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 15:22:27 selected: AnimCutscene
+[cutscene] 15:22:27 first update at +4457 ms
+[cutscene] 15:22:27 event at frame 0 (+4457 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 500.0), 'dur': 0.0, 'ease': ''}}
+[cutscene] 15:22:27 event at frame 0 (+4457 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 0.0, 'ease': ''}}
+[cutscene] 15:22:27 event at frame 0 (+4457 ms): {'cam': {'x': ('abs', 538.0), 'y': ('abs', 923.0), 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 15:22:27 event at frame 0 (+4457 ms): {'zoom': {'zoom': 1.08, 'relative': True, 'dur': 3.4, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 15:22:27 event at frame 22 (+4457 ms): {'dadAnim': 'erectIntro1'}
+[cutscene] 15:22:27   check qt/erectIntro1: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 1': ok, 89 frames, 147 sprites
+[cutscene] 15:22:27 event at frame 22 (+4457 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_1', 'subs': 'subtitles/$lang/cutsceneErect/alright-cutie'}
+[cutscene] 15:22:27 event at frame 62 (+4457 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 15:22:27 event at frame 62 (+4457 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 3.0, 'ease': 'FlxEase.expoOut'}}
+[cutscene] 15:22:27 event at frame 84 (+4457 ms): {'cam': {'x': ('abs', 1090.0), 'y': ('abs', 931.0), 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:27 event at frame 84 (+4457 ms): {'zoom': {'zoom': 1.3, 'relative': True, 'dur': 2.6, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:27 event at frame 104 (+4457 ms): {'playerAnim': 'superHey'}
+[cutscene] 15:22:27 event at frame 104 (+4457 ms): {'sound': 'gameplay/cutsceneSfx/english/bf/bf_erect_yeah'}
+[cutscene] 15:22:27 first draw at +4457 ms
+[cutscene] 15:22:29 event at frame 137 (+5732 ms): {'cam': {'x': ('abs', 1040.0), 'y': ('abs', 931.0), 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 15:22:29 event at frame 137 (+5732 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 0.8, 'ease': 'FlxEase.elasticOut'}}
+[cutscene] 15:22:29 event at frame 144 (+6002 ms): {'dadAnim': 'erectIntro2'}
+[cutscene] 15:22:29   check qt/erectIntro2: atlas shared:characters/QT_assets/qt-erect, label 'qt erect intro 2': ok, 118 frames, 147 sprites
+[cutscene] 15:22:29 event at frame 150 (+6263 ms): {'cam': {'x': ('abs', 510.0), 'y': ('abs', 923.0), 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:29 event at frame 150 (+6263 ms): {'zoom': {'zoom': 1.16, 'relative': True, 'dur': 2.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:30 event at frame 170 (+7117 ms): {'sound': 'gameplay/cutsceneSfx/$lang/bf/qt_erect_intro_2', 'subs': 'subtitles/$lang/cutsceneErect/well-see'}
+[cutscene] 15:22:31 event at frame 202 (+8437 ms): {'cam': {'x': ('role', 'dad', 0.0), 'y': ('role', 'dad', 0.0), 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:31 event at frame 202 (+8437 ms): {'zoom': {'zoom': 1.0, 'relative': True, 'dur': 4.5, 'ease': 'FlxEase.quartInOut'}}
+[cutscene] 15:22:33 AnimCutscene ended after 10271 of 9800 ms, 20/20 events fired, skipped=False
+[cutscene] 15:22:33 countdown begins
+[cutscene] 15:27:24 --- start song='roses' variation='erect' opponent='senpai-angry' player='bf-pixel' stage='schoolErect' story=False skip_cutscene=False
+[cutscene] 15:27:24 detect ('erect'): roses: no song script found
+[cutscene] 15:27:24 freeplay: no intro timeline or script intro for 'roses' ('erect')
+[cutscene] 15:27:24 selected: NONE (straight to countdown)
+[cutscene] 15:27:24 countdown begins
+[cutscene] 11:14:53 --- start song='release' variation='default' opponent='garcellodead' player='bf' stage='strangeAlleySmokey' story=False skip_cutscene=False
+[cutscene] 11:14:53 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\.cache\garcello_v-slice_939b9\scripts\songs\release.hxc does not cancel and restart the countdown
+[cutscene] 11:14:53 freeplay: no intro timeline or script intro for 'release' ('default')
+[cutscene] 11:14:53 selected: NONE (straight to countdown)
+[cutscene] 11:14:53 countdown begins
+[cutscene] 11:19:33 --- start song='release' variation='default' opponent='garcellodead' player='bf' stage='strangeAlleySmokey' story=False skip_cutscene=False
+[cutscene] 11:19:33 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\.cache\garcello_v-slice_939b9\scripts\songs\release.hxc does not cancel and restart the countdown
+[cutscene] 11:19:33 freeplay: no intro timeline or script intro for 'release' ('default')
+[cutscene] 11:19:33 selected: NONE (straight to countdown)
+[cutscene] 11:19:33 countdown begins
+[cutscene] 11:23:15 --- start song='release' variation='default' opponent='garcellodead' player='bf' stage='strangeAlleySmokey' story=False skip_cutscene=False
+[cutscene] 11:23:15 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\.cache\garcello_v-slice_939b9\scripts\songs\release.hxc does not cancel and restart the countdown
+[cutscene] 11:23:15 freeplay: no intro timeline or script intro for 'release' ('default')
+[cutscene] 11:23:15 selected: NONE (straight to countdown)
+[cutscene] 11:23:15 countdown begins
+[cutscene] 11:32:56 --- start song='release' variation='default' opponent='garcellodead' player='bf' stage='strangeAlleySmokey' story=False skip_cutscene=False
+[cutscene] 11:32:56 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\.cache\garcello_v-slice_939b9\scripts\songs\release.hxc does not cancel and restart the countdown
+[cutscene] 11:32:56 freeplay: no intro timeline or script intro for 'release' ('default')
+[cutscene] 11:32:56 selected: NONE (straight to countdown)
+[cutscene] 11:32:56 countdown begins
+[cutscene] 11:35:51 --- start song='reoccurance' variation='default' opponent='nonsense' player='bf-nonsense' stage='nonsenseRoom' story=False skip_cutscene=False
+[cutscene] 11:35:51 detect: C:\Users\joshu\Documents (main)\fnf python edition\Funkin-main-python\mods\.cache\vs_nonsense_v15_v10_ab842\Vs Nonsense V1.5 + V1.0\scripts\songs\reoccurance.hxc does not cancel and restart the countdown
+[cutscene] 11:35:51 freeplay: no intro timeline or script intro for 'reoccurance' ('default')
+[cutscene] 11:35:51 selected: NONE (straight to countdown)
+[cutscene] 11:35:51 countdown begins

@@ -1,0 +1,30 @@
+# File: Funkin-main-python/requirements.txt
+# Runtime dependencies for the Friday Night Funkin' Python source port.
+# Install with: python -m pip install -r requirements.txt
+#
+# Everything the port imports that is not in the Python standard library lives
+# here, including the audio analysis and video-cutscene components:
+#   - Audio : pygame.mixer (gameplay/menu/cutscene audio), numpy (spectrum bars,
+#             title hue-shift)
+#   - Video : opencv-python (decodes the week 7 .mp4/.mkv/.webm cutscenes),
+#             imageio-ffmpeg (bundles an ffmpeg binary used to extract the
+#             cutscene audio track; falls back to ffmpeg on PATH)
+# Wall-clock timing, JSON, XML atlases and the F2 chart picker (tkinter) all use
+# the standard library, so nothing else needs installing.
+
+# --- Core ---------------------------------------------------------------------
+pygame>=2.6.1,<3
+
+# --- Audio --------------------------------------------------------------------
+# Optional in code (guarded by try/except), but needed for the A-Bot spectrum
+# bars (AudioManager.music_levels) and the title-screen hue-shift ColorSwap.
+numpy>=1.24
+
+# --- Video cutscenes ----------------------------------------------------------
+# VideoCutscene.py imports cv2 and degrades to "no video" without it.
+# Verified with the OpenCV 5.x wheels; the VideoCapture/cvtColor calls it uses
+# are unchanged across 4.x and 5.x.
+opencv-python>=4.8
+# Provides imageio_ffmpeg.get_ffmpeg_exe(); without it cutscene audio is silent
+# unless ffmpeg is already on PATH.
+imageio-ffmpeg>=0.5
